@@ -12,13 +12,36 @@
 
 Gamiga is a Commodore Amiga emulator on the PUAE core: A500, A600, A1200, A4000, CDTV and CD32 profiles, floppy, hard drive, CD and archive support, over 40,000 known disks recognised offline, a touch joystick, trackpad mouse, the Amiga keyboard and game controllers, save states, rewind, CRT screen effects and two-player over Wi-Fi or Bluetooth. No adverts, no tracking and no account.
 
-- A500, A600, A1200 and more machine profiles, with PAL and NTSC timing
-- Opens ADF, HDF, LHA, CD images, ZIP archives and multi-disk M3U playlists
-- A game library with 40,000+ known disk titles recognised offline, covers, favourites and collections
-- On-screen joystick, trackpad and Amiga keyboard, plus game controllers
-- Ten save slots, auto saves, rewind, fast-forward, screenshots and CRT screen effects
-- Two players over local Wi-Fi or Bluetooth, with no online service
-- No adverts, no tracking, no account
+### Machines and files
+
+- **Real Amiga core:** The PUAE emulation core, compiled into the app for 64-bit phones.
+- **Every classic model:** A500, A500 Plus, A600, A1200, A4000/030 and /040, plus CDTV, CD32 and an experimental A1000, with CPU and memory overrides.
+- **Disks, drives and CDs:** ADF and compressed floppies, HDF hard drives, LHA, CD images, ZIP archives and grouped M3U playlists for multi-disk games.
+- **Kickstart Manager:** Import your own Kickstart ROMs, checked against known versions, or use the built-in open-source AROS ROM.
+- **Amiga Test Kit:** The free diagnostic disk is built in, so you can boot an Amiga straight away.
+
+### Your library
+
+- **40,000+ disks recognised:** An offline catalogue matches your disks to their title, year and publisher.
+- **Covers and collections:** Import box art, take automatic screenshot previews, and sort into favourites, genres and collections.
+- **Per-game settings:** Each game remembers its machine, filter and controller choices.
+- **Play history:** Continue-playing cards, recent games and your own play time.
+
+### Playing
+
+- **Touch controls:** A joystick and fire buttons in portrait or landscape, with size, opacity and layout presets you name and save.
+- **Amiga keyboard and mouse:** The full Amiga keyboard, a trackpad mouse and a quick-key button.
+- **Game controllers:** Physical controllers, with two players on one phone.
+- **Save and rewind:** Ten save slots, three rotating auto saves, rewind and fast-forward.
+- **Screen effects:** Twelve display modes including CRT, Composite and Commodore Monitor, with live monitor calibration.
+- **Screenshots and recording:** Capture a screenshot or record a video of your game with its sound.
+
+### Together and safe
+
+- **Two-player over Wi-Fi or Bluetooth:** Turn a second phone into a wireless controller, which doesn't need the game, or run the same game in sync on both phones.
+- **Share the app:** Send Gamiga to a friend's phone over Quick Share, Bluetooth or a one-time local Wi-Fi link. Games and ROMs are never sent.
+- **Backups:** Plain or password-protected encrypted backups, checked before anything is replaced.
+- **Three themes:** Graphite & Copper, Classic and Neon.
 
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#gamiga).
 
